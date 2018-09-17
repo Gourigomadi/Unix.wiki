@@ -1,4 +1,6 @@
-# ** OPTIONS:**
+# UNIX AND SHELL PROGRAMMING
+
+# # ** OPTIONS:**
 -T, --ctime
               Print human-readable timestamps.
 
@@ -32,3 +34,4 @@
        -w, --follow
               Wait for new messages.  This feature is supported only on
               systems with a readable /dev/kmsg (since kernel 3.5.0).
+![dmesg w](https://github.com/Gourigomadi/Unix/blob/master/dmesg%20w.PNG)
