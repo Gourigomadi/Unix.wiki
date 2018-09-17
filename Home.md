@@ -27,6 +27,7 @@
 
        -u, --userspace
               Print userspace messages.
+![dmesg u](https://github.com/Gourigomadi/Unix/blob/master/dmesg%20u.PNG)
 
        -w, --follow
               Wait for new messages.  This feature is supported only on
