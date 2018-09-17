@@ -23,6 +23,7 @@
 
               The iso format has the same issue as ctime: the time may be
               inaccurate when a system is suspended and resumed.
+![dmesg -timeformat](https://github.com/Gourigomadi/Unix/blob/master/dmesg%20-timeformat.PNG)
 
        -u, --userspace
               Print userspace messages.
