@@ -9,6 +9,7 @@
 
        -t, --notime
               Do not print kernel's timestamps.
+![dmesg -t](https://github.com/Gourigomadi/Unix/blob/master/dmesg%20-t%202.PNG)
 
        --time-format format
               Print timestamps using the given format, which can be ctime,
