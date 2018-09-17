@@ -5,6 +5,7 @@
               Be aware that the timestamp could be inaccurate!  The time
               source used for the logs is not updated after system
               SUSPEND/RESUME.
+![dmesg T](https://github.com/Gourigomadi/Unix/blob/master/dmesg%20-T.PNG)
 
        -t, --notime
               Do not print kernel's timestamps.
